@@ -1,0 +1,29 @@
+{
+  "threshold": 0.35,
+  "feature_order": [
+    "age",
+    "systolic_bp",
+    "pulse_pressure",
+    "BMI",
+    "cholesterol_level",
+    "glucose_level",
+    "gender",
+    "smoke",
+    "alcohol",
+    "active"
+  ],
+  "impute_medians": {
+    "age": 53.0,
+    "systolic_bp": 120.0,
+    "pulse_pressure": 40.0,
+    "BMI": 26.346494034400994
+  },
+  "impute_modes": {
+    "cholesterol_level": 1,
+    "glucose_level": 1,
+    "gender": 1,
+    "smoke": 0,
+    "alcohol": 0,
+    "active": 1
+  }
+}
